@@ -1,0 +1,1 @@
+[DDD](https://www.thoughtworks.com/insights/blog/domain-driven-design-services-architecture#:~:text=An%20interesting%20software%20design%20technique,relevant%20to%20our%20use%20cases.&text=When%20building%20applications%2C%20DDD%20talks%20about%20problems%20as%20domains%20and%20subdomains)
